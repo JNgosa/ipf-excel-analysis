@@ -1,6 +1,6 @@
 # IPF Raw Powerlifting Analysis (Excel)
 
-An Excel project analysing **~394,000 IPF-affiliated raw, full-power (squat/bench/deadlift) competition entries from 2019 onwards**, taken from the OpenIPF dataset. The workbook uses Power Query to clean the data, formulas and PivotTables to analyse it, an interactive dashboard to present it, and Power Pivot/DAX measures to go further.
+An Excel project analysing **~390,000 IPF-affiliated raw, full-power (squat/bench/deadlift) competition entries from 2019 onwards**, taken from the OpenIPF dataset. The workbook uses Power Query to clean the data, formulas and PivotTables to analyse it, an interactive dashboard to present it, and Power Pivot/DAX measures to go further.
 
 > Built as part of my portfolio while working toward a data analyst / data science role. Powerlifting is one of my hobbies, so I chose a topic I know well, which helped me spot when the data didn't look right.
 
@@ -21,7 +21,7 @@ An Excel project analysing **~394,000 IPF-affiliated raw, full-power (squat/benc
 - **Source:** [OpenIPF](https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html) bulk CSV export (exported 20/09/2026)
 - **Raw file:** ~320 MB, too large to open directly in Excel
 - **Scope after filtering:** Raw equipment, SBD events, IPF parent federation, meets from 1 Jan 2019 onwards, weight class recorded
-- **Rows loaded:** ~394,000 entries (~158,000 unique lifters)
+- **Rows loaded:** ~390,000 entries (~158,000 unique lifters)
 - **Not included in this repo:** the raw CSV. Download it from OpenIPF and see [How to use](#how-to-use).
 
 ---
