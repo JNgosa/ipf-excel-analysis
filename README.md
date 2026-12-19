@@ -14,8 +14,23 @@ An Excel project analysing **~390,000 IPF-affiliated raw, full-power (squat/benc
 - **Top 10 superheavy lifters (best total)**: bar chart, one row per lifter
 - **Filters:** Sex, Federation and Date (timeline). Select **IPF** in the Federation filter to see international meets only, or a national federation (e.g. BP) to compare.
 
+--- 
+## Workflow
+ 
+```mermaid
+flowchart TD
+    A[OpenIPF CSV<br/>320 MB, too big to open in excel] --> B[Power Query<br/>Filter, set types, add columns]
+    B --> C[tblLifters<br/>~390k cleaned rows]
+    C --> D[Formulas<br/>XLOOKUP, FILTER, SORT]
+    C --> E[PivotTables<br/>Averages, top 10s]
+    C --> F[Power Pivot<br/>DAX measures]
+    E --> G[Dashboard<br/>Charts and slicers]
+    D --> H[GitHub repo<br/>Workbook and README]
+    G --> H
+    F --> H
+```
+ 
 ---
-
 ## Data
 
 - **Source:** [OpenIPF](https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html) bulk CSV export (exported 20/09/2026)
