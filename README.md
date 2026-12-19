@@ -2,6 +2,8 @@
 
 An Excel project analysing **~390,000 IPF-affiliated raw, full-power (squat/bench/deadlift) competition entries from 2019 onwards**, taken from the OpenIPF dataset. The workbook uses Power Query to clean the data, formulas and PivotTables to analyse it, an interactive dashboard to present it, and Power Pivot/DAX measures to go further.
 
+To try it quickly, point Change Source at data/sample.csv (5,000 rows). Note that it's a demo only: the rows are consecutive, so results won't match the full dataset.
+
 > Built as part of my portfolio while working toward a data analyst / data science role. Powerlifting is one of my hobbies, so I chose a topic I know well, which helped me spot when the data didn't look right.
 
 ---
