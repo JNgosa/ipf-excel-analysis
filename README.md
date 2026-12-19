@@ -8,7 +8,7 @@ An Excel project analysing **~394,000 IPF-affiliated raw, full-power (squat/benc
 
 ## Dashboard
 
-![Dashboard screenshot](images/dashboard.png)
+![Dashboard screenshot](Images/dashboard.png)
 
 - **Average total by weight class**: column chart.
 - **Top 10 superheavy lifters (best total)**: bar chart, one row per lifter
